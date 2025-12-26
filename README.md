@@ -1,16 +1,49 @@
-# React + Vite
+# 🔥 FLAMES Game – React App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **FLAMES relationship game** built using **React**, **Vite**, and **Tailwind CSS**.  
+Enter two names and instantly find the relationship result 💖
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌈 What is FLAMES?
 
-## React Compiler
+FLAMES is a fun game that predicts relationships based on names:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 💙 **F** – Friends  
+- ❤️ **L** – Love  
+- 🤗 **A** – Affection  
+- 💍 **M** – Marriage  
+- ⚔️ **E** – Enemy  
+- 🧑‍🤝‍🧑 **S** – Sibling  
 
-## Expanding the ESLint configuration
+The game removes common characters from both names and uses the remaining count to determine the relationship.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🚀 Features
+
+- ⚡ Built with **Vite** for fast performance  
+- ⚛️ Uses **React functional components**  
+- 🎨 Styled using **Tailwind CSS**  
+- 📱 Fully responsive UI  
+- 🧠 Accurate FLAMES calculation logic  
+- 🧹 Automatically removes common characters  
+
+---
+
+## 🛠️ Tech Stack
+
+- ⚛️ **React**
+- ⚡ **Vite**
+- 🎨 **Tailwind CSS**
+- 🧪 **JavaScript (ES6+)**
+
+---
+
+## 📦 Installation & Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/flames-react-app.git
+cd flames-react-app
